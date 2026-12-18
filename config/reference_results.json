@@ -1,0 +1,9 @@
+{
+ "_comment": "Values reported in the manuscript, checked by `reproduce`.",
+ "response_type_counts": {
+  "nonresponder": 46,
+  "fading": 20,
+  "sustained": 12
+ },
+ "game_chain_sustained_minus_transient_pre": 2.09
+}
